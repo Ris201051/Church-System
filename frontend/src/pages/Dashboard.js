@@ -1,0 +1,1 @@
+import React from 'react'; export default function Dashboard(){ return (<div className="card"><h2>Admin Dashboard</h2><p>Use backend APIs to manage content. Protect routes with tokens in production.</p></div>); }

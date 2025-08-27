@@ -1,0 +1,1 @@
+Frontend: set REACT_APP_API_URL in .env and run `npm install` then `npm start`.
